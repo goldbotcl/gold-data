@@ -1,20 +1,8 @@
 {
- "updated": "2026-12-06 17:35",
- "g18": {
-  "last": 259090000.0,
-  "t": 1796565600,
-  "pref": "2"
- },
- "usd": {
-  "last": 2922300.0,
-  "t": 1796565600,
-  "pref": "2"
- },
- "ons": {
-  "last": 3794.98,
-  "t": 1796538300,
-  "pref": "2"
- },
+ "updated": "2026-12-06 17:38",
+ "g18_err": "3:HTTP Error 429: Too Many Requests",
+ "usd_err": "3:HTTP Error 429: Too Many Requests",
+ "ons_err": "3:HTTP Error 429: Too Many Requests",
  "mazaneh_err": "3:HTTP Error 429: Too Many Requests",
  "sekke_err": "3:HTTP Error 429: Too Many Requests"
 }
