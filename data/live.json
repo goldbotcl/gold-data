@@ -1,8 +1,6 @@
 {
- "updated": "2026-12-06 17:50",
- "g18_err": "3:HTTP Error 429: Too Many Requests",
- "usd_err": "3:HTTP Error 429: Too Many Requests",
- "ons_err": "3:HTTP Error 429: Too Many Requests",
- "mazaneh_err": "3:HTTP Error 429: Too Many Requests",
- "sekke_err": "3:HTTP Error 429: Too Many Requests"
+ "updated": "2026-12-06 17:55",
+ "g18_err": "HTTP Error 429: Too Many Requests",
+ "usd_err": "HTTP Error 429: Too Many Requests",
+ "ons_err": "HTTP Error 429: Too Many Requests"
 }
