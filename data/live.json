@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-14 18:20",
+ "updated": "2026-12-14 18:25",
  "g18": {
   "last": 247506000.0,
   "t": 1797258900
@@ -12,7 +12,5 @@
   "last": 3697.02,
   "t": 1797258300
  },
- "g18_err": "'utf-8' codec can't decode byte 0xf7 in position 3: invalid start byte",
- "usd_err": "'utf-8' codec can't decode byte 0xf7 in position 3: invalid start byte",
  "source": "servatmandi"
 }
