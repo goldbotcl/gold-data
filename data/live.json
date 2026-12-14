@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-14 11:55",
+ "updated": "2026-12-14 12:00",
  "g18": {
   "last": 251081000.0,
   "t": 1797234900
@@ -12,5 +12,8 @@
   "last": 3705.13,
   "t": 1797233100
  },
+ "g18_err": "string argument should contain only ASCII characters",
+ "usd_err": "string argument should contain only ASCII characters",
+ "ons_err": "string argument should contain only ASCII characters",
  "source": "servatmandi"
 }
