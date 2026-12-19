@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19 17:45",
+ "updated": "2026-12-19 17:50",
  "g18": {
   "last": 250403870.0,
   "t": 1797689100
@@ -12,5 +12,7 @@
   "last": 3657.61,
   "t": 1797686700
  },
+ "g18_err": "HTTP Error 503: Service Unavailable",
+ "usd_err": "HTTP Error 503: Service Unavailable",
  "source": "servatmandi"
 }
