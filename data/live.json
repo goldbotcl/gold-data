@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25 02:50",
+ "updated": "2026-12-25 02:55",
  "g18": {
   "last": 249055700.0,
   "t": 1798153500
@@ -12,7 +12,5 @@
   "last": 3636.795,
   "t": 1798151100
  },
- "g18_err": "'utf-8' codec can't decode byte 0xf3 in position 0: invalid continuation byte",
- "usd_err": "'utf-8' codec can't decode byte 0xf3 in position 0: invalid continuation byte",
  "source": "servatmandi"
 }
